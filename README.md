@@ -1,1 +1,1 @@
-# Merili-johanson-studio
+# merili-johanson-studio
