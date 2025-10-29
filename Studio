@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merili Johanson Studio</title>
+<style>
+  body { font-family: Poppins, sans-serif; margin:0; padding:0; background-color:#fff;}
+  h2, h3 { color:#5D3A9B; text-align:center; }
+  section { padding:50px 20px; max-width:1200px; margin:0 auto;}
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:15px; }
+  .card { border-radius:10px; box-shadow:0 2px 6px rgba(0,0,0,0.1); padding:20px; text-align:center; background:#fff; }
+  .cta-btn { display:inline-block; background-color:#5D3A9B; color:#fff; padding:12px 30px; text-decoration:none; border-radius:8px; font-size:16px; margin-top:20px; }
+  .grid-item { position:relative; overflow:hidden; }
+  .grid-item img { width:100%; display:block; transition: transform 0.3s; }
+  .grid-item .overlay { position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.3);opacity:0;transition:opacity 0.3s;display:flex;align-items:center;justify-content:center;color:#fff;font-size:18px; text-align:center; }
+  .grid-item:hover img { transform:scale(1.05); }
+  .grid-item:hover .overlay { opacity:1; }
+  footer { background:#f8f8f8; text-align:center; padding:30px 20px; font-size:14px; }
+  footer a { color:#5D3A9B; text-decoration:none; margin:0 10px; }
+  .contact-info p { margin:5px 0; }
+  @media(max-width:600px){.grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<!-- Avaleht / Hero -->
+<section id="hero" style="text-align:center;">
+  <h2>Tervitus!</h2>
+  <p>Vipper. Bryn. Silkeaktig hud.</p>
+  <a href="#kontakt" class="cta-btn">Broneeri aeg</a>
+  <a href="#koolitused" class="cta-btn">Meld deg på kurs</a>
+</section>
+
+<!-- Teenused -->
+<section id="teenused">
+  <h2>Teenused</h2>
+  <div class="grid">
+    <!-- Ripsmed -->
+    <div class="card">
+      <h3>Lash lift</h3>
+      <p>980 kr</p>
+      <a href="#kontakt" class="cta-btn">Broneeri aeg</a>
+    </div>
+    <div class="card">
+      <h3>Ripsme tutikud</h3>
+      <p>300 kr</p>
+      <a href="#kontakt" class="cta-btn">Broneeri aeg</a>
+    </div>
+    <div class="card">
+      <h3>Ripsmete toonimine</h3>
+      <p>250 kr</p>
+      <a href="#kontakt" class="cta-btn">Broneeri aeg</a>
+    </div>
+
+    <!-- Kulmud -->
+    <div class="card">
+      <h3>Kulmu vahatamine</h3>
+      <p>250 kr</p>
+      <a href="#kontakt" class="cta-btn">Broneeri aeg</a>
+    </div>
+    <div class="card">
+      <h3>Kulmu toonimine</h3>
+      <p>250 kr</p>
+      <a href="#kontakt" class="cta-btn">Broneeri aeg</a>
+    </div>
+    <div class="card">
+      <h3>Kulmu vahatamine ja toonimine</h3>
+      <p>620 kr</p>
+      <a href="#kontakt" class="cta-btn">Broneeri aeg</a>
+    </div>
+
+    <!-- Vahatamine -->
+    <div class="card">
+      <h3>Üla huule vahatamine</h3>
+      <p>170 kr</p>
+      <a href="#kontakt" class="cta-btn">Broneeri aeg</a>
+    </div>
+    <div class="card">
+      <h3>Lõua vahatamine</h3>
+      <p>170 kr</p>
+      <a href="#kontakt" class="cta-btn">Broneeri aeg</a>
+    </div>
+    <div class="card">
+      <h3>Näo vahatamine</h3>
+      <p>440 kr</p>
+      <a href="#kontakt" class="cta-btn">Broneeri aeg</a>
+    </div>
+  </div>
+</section>
+
+<!-- Koolitused -->
+<section id="koolitused">
+  <h2>Koolitused</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Korean Lash Lift online kursus</h3>
+      <p>Kursus: 3599 kr</p>
+      <p>Starter kit: 449 kr</p>
+      <p>Sertifikaat ja lisatugi</p>
+      <a href="#kontakt" class="cta-btn">Meld deg på kurs</a>
+    </div>
+    <div class="card">
+      <h3>Brow Lamination online kursus</h3>
+      <p>Hind: [Lisa hind]</p>
+      <p>Sertifikaat ja lisatugi</p>
+      <a href="#kontakt" class="cta-btn">Meld deg på kurs</a>
+    </div>
+  </div>
+</section>
+
+<!-- Galerii -->
+<section id="galerii">
+  <h2>Minu tööd</h2>
+  <div class="grid">
+    <div class="grid-item">
+      <img src="https://via.placeholder.com/400x400" alt="Vippeløft">
+      <div class="overlay">Vippeløft</div>
+    </div>
+    <div class="grid-item">
+      <img src="https://via.placeholder.com/400x400" alt="Brynstyling">
+      <div class="overlay">Brynstyling</div>
+    </div>
+    <div class="grid-item">
+      <img src="https://via.placeholder.com/400x400" alt="Brynlaminering">
+      <div class="overlay">Brynlaminering</div>
+    </div>
+    <div class="grid-item">
+      <img src="https://via.placeholder.com/400x400" alt="Vippeløft og Brynlaminering">
+      <div class="overlay">Vippeløft og Brynlaminering</div>
+    </div>
+  </div>
+  <div class="cta-container" style="text-align:center; margin-top:30px;">
+    <a href="#kontakt" class="cta-btn">Broneeri aeg</a>
+  </div>
+</section>
+
+<!-- Kontakt -->
+<section id="kontakt">
+  <h2>Kontakt</h2>
+  <div class="contact-info" style="text-align:center; margin-bottom:20px;">
+    <p>Gamle Trysilveg 2, Elverum, Norra</p>
+    <p>Tel: 48631100</p>
+    <p>Email: merilijo@gmail.com</p>
+    <p>Instagram & Facebook: Merili Johanson Studio</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <a href="#hero">Avaleht</a> | 
+  <a href="#teenused">Teenused</a> | 
+  <a href="#koolitused">Koolitused</a> | 
+  <a href="#kontakt">Kontakt</a>
+</footer>
+
+</body>
+</html>
